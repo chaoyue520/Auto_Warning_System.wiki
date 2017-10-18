@@ -1,4 +1,4 @@
-Linux `mutt` 用于发送或批量发送邮件
+`mutt` 用于发送或批量发送邮件
 
 * 安装mutt
 
@@ -9,6 +9,7 @@ Linux `mutt` 用于发送或批量发送邮件
       vim ./.muttrc
       set charset="utf-8"
       set rfc2047_parameters=yes
+      set from=xxx@xx.com  --设置发件人信息
 
 * 发送邮件，举例
 
