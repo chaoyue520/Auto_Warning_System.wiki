@@ -1,0 +1,38 @@
+HTML `表格` 由 `<table>` 标签定义。
+
+* 若干行组成：由 `<tr>` 标签定义
+* 每行被分割成若干单元格：由 `<td>` 标签定义。td表示table data
+
+#
+* 举个栗子
+
+      <table border="1">
+      <tr>
+      <th>Heading</th>
+      <th>Another Heading</th>
+      </tr>
+      <tr>
+      <td>row 1, cell 1</td>
+      <td>row 1, cell 2</td>
+      </tr>
+      <tr>
+      <td>row 2, cell 1</td>
+      <td>row 2, cell 2</td>
+      </tr>
+      </table>
+
+* 运行结果如下
+      <table border="1">
+      <tr>
+      <th>Heading</th>
+      <th>Another Heading</th>
+      </tr>
+      <tr>
+      <td>row 1, cell 1</td>
+      <td>row 1, cell 2</td>
+      </tr>
+      <tr>
+      <td>row 2, cell 1</td>
+      <td>row 2, cell 2</td>
+      </tr>
+      </table>
