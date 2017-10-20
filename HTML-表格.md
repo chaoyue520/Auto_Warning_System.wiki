@@ -14,12 +14,12 @@ HTML `表格` 由 `<table>` 标签定义。
       <th>Another Heading</th>
       </tr>
       <tr>
-      <td>row 1, cell 1</td>
-      <td>row 1, cell 2</td>
+         <td>row 1, cell 1</td>
+         <td>row 1, cell 2</td>
       </tr>
       <tr>
-      <td>row 2, cell 1</td>
-      <td>row 2, cell 2</td>
+         <td>row 2, cell 1</td>
+         <td>row 2, cell 2</td>
       </tr>
       </table>
 
@@ -30,11 +30,11 @@ HTML `表格` 由 `<table>` 标签定义。
       <th>Another Heading</th>
       </tr>
       <tr>
-      <td>row 1, cell 1</td>
-      <td>row 1, cell 2</td>
+         <td>row 1, cell 1</td>
+         <td>row 1, cell 2</td>
       </tr>
       <tr>
-      <td>row 2, cell 1</td>
-      <td>row 2, cell 2</td>
+         <td>row 2, cell 1</td>
+         <td>row 2, cell 2</td>
       </tr>
       </table>
