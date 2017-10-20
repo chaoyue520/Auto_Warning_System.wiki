@@ -14,7 +14,7 @@
 * 发送邮件，举例
       date_a=`date "+%Y-%m-%d"`  --设置年月日的时间格式
       MAIL='xxx@xx.com'  --收件人
-      mutt -s "JXJ_simivalue_score_monitor - $date_a" -F ./.muttrc -e 'set content_type="text/html"' $MAIL < ./auto_monitor_mail/[simi_a.html](https://github.com/chaoyue520/Auto_Warning_System/wiki/simi_a.html)
+      mutt -s "JXJ_simivalue_score_monitor - $date_a" -F ./.muttrc -e 'set content_type="text/html"' $MAIL < ./auto_monitor_mail/[simi_a.html](https://github.com/chaoyue520/Auto_Warning_System/wiki/%E9%82%AE%E4%BB%B6%E6%AD%A3%E6%96%87-simi_a.html)
 
       -s 是邮件的主旨
       -F 指定mutt程序的配置文件
